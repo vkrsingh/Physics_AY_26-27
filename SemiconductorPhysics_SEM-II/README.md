@@ -18,12 +18,12 @@
 
 ## Course Outcomes:
 
-CO1: Learners will be able to USE and DEMOSTRATE his/her ability earned here to apply it to calculate Hall voltage
-CO2: Learners will be able to CALCULATE barrier potential and PLOT I-V characteristics of p-n junction diode
-CO3: Learners will be able to PLOT I - V characteristics and understand their applications of some special diodes
-CO4: Learners will be able to CALCULATE current gain and PLOT I-V characteristics for CB-CE configurations
-CO5: Learners will be able to PLOT I-V characteristics and understand applications of FETs
-CO6: Learners will be able to APPLY the knowledge of Nano Technology to certain emerging areas of technology
+1. Learners will be able to USE and DEMOSTRATE his/her ability earned here to apply it to calculate Hall voltage
+2. Learners will be able to CALCULATE barrier potential and PLOT I-V characteristics of p-n junction diode
+3. Learners will be able to PLOT I - V characteristics and understand their applications of some special diodes
+4. Learners will be able to CALCULATE current gain and PLOT I-V characteristics for CB-CE configurations
+5. Learners will be able to PLOT I-V characteristics and understand applications of FETs
+6. Learners will be able to APPLY the knowledge of Nano Technology to certain emerging areas of technology
 
 ---
 
