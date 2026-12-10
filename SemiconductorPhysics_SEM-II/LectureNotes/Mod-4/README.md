@@ -1,8 +1,7 @@
 ## Course Catch-Up & External References
 To assist students who were absent or need revision on relevant topic, the following external video reference covers the core concepts discussed in class:
 
-LASER & Fiber Optics Complete Play List: 
-https://www.youtube.com/watch?v=Va17OKaktdg&list=PL1KnbHRWngxGzwvw_9GG1oEiaA3N2KPIq&index=6
+BJTs: 
 
 ---
 ### Fair Use & Copyright Notice
