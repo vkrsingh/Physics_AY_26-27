@@ -1,31 +1,29 @@
-# Applied Physics (BSC102)
+# Semiconductor Physics (BSC2022)
 
-## Repository: AP_Course_FE_2026-2027_SEM-I
-
-### Course Code: BSC2023
-### Course Name: Applied Physics
+### Course Code: BSC2022
+### Course Name: Semiconductor Physics
 
 ---
 
 ## Course Objectives:
 
-1. To provide students with a basic understanding of laser operation.
-2. To explain the basic working principle of Optical fiber and its use in communication technology.
-3. To demonstrate principles of interference in thin film.
-4. To describe Maxwell’s equations and their significance.
-5. To build a foundation of quantum mechanics needed for modern technology.
-6. To give exposure to the concept of Fermi level in semiconductors.
+1.	To provide students with a basic understanding of Semiconductors in the field of Basic Engineering.
+2.	To explain basic importance of p-n junction diodes.
+3.	To learn about few special diodes important for semiconductor industry.
+4.	To understand the basics of transistors and their applications in the field of electronics.
+5.	To build foundation of Field effect transistors and their applications.
+6.	To give exposure to the upcoming field of Nano technology in the field of solid state physics.
 
 ---
 
 ## Course Outcomes:
 
-1. Learners will be able to ILLUSTRATE the use of laser in LiDAR and Barcode reading.
-2. Learners will be able to APPLY the foundation of fiber optics in the development of modern communication technology.
-3. Learners will be able to determine the wavelength of light and refractive index of liquid using the interference phenomenon.
-4. Learners will be able to ARTICULATE the significance of Maxwell’s equations.
-5. Learners will be able to RELATE the foundations of quantum mechanics with the development of modern technology.
-6. Learner will be able to CLASSIFY semiconductors and EXPLAIN variation of Fermi level with temperature and doping concentration.
+CO1: Learners will be able to USE and DEMOSTRATE his/her ability earned here to apply it to calculate Hall voltage
+CO2: Learners will be able to CALCULATE barrier potential and PLOT I-V characteristics of p-n junction diode
+CO3: Learners will be able to PLOT I - V characteristics and understand their applications of some special diodes
+CO4: Learners will be able to CALCULATE current gain and PLOT I-V characteristics for CB-CE configurations
+CO5: Learners will be able to PLOT I-V characteristics and understand applications of FETs
+CO6: Learners will be able to APPLY the knowledge of Nano Technology to certain emerging areas of technology
 
 ---
 
@@ -33,33 +31,25 @@
 
 | Sr. No. | Name of Module | Detailed Content | Hours | CO Mapping |
 |:---:|---|---|:---:|:---:|
-| - | **Prerequisite** | Basic knowledge of optics and atomic structure, Wavefront and Huygens principle, reflection and refraction, Interference by division of wavefront, Refractive index of a material, Snell’s law, Basics of vector algebra, partial differentiation concepts, Dual nature of radiation, Photoelectric effect, Matter waves, Davisson-Germer experiment. Intrinsic and extrinsic semiconductors, electrical resistivity and conductivity concepts | - | - |
-| 1 | **Lasers** | Lasers: Spontaneous and stimulated emission, population inversion, pumping, active medium & active center, resonant cavity, coherence length and coherence time, Characteristics of lasers, He-Ne laser: construction and working. (i) Elementary knowledge of LiDAR (ii) Barcode reader (iii) Application of laser in metal work | 4 | CO1 |
-| 2 | **Fibre Optics** | Optical fibers: Critical angle, acceptance angle, acceptance cone, numerical aperture, total internal reflection and propagation of light, Types of optical fibers: Single mode & multimode, step index & graded index, attenuation, attenuation coefficient, factors affecting attenuation, Fibre Optic Communication System, Advantages of optical fiber communication. | 4 | CO2 |
-| 3 | **Interference In Thin Films** | Interference in thin film of uniform thickness, conditions of maxima and minima for reflected system, Conditions for maxima and minima for wedge shaped film (qualitative), Engineering Applications – (i) Newton’s rings for determination of unknown monochromatic wavelength and refractive Index of transparent liquid (ii) Anti-Reflecting Coating | 4 | CO3 |
-| 4 | **Electrodynamics** | Vector Calculus : Gradient, Divergence, Curl. Gauss’s law, Amperes’ circuital Law, Faraday’s law, Divergence theorem , Stokes theorem Maxwell’s equations in point form, Integral form and their significance (Cartesian coordinate only) | 4 | CO4 |
-| 5 | **Quantum Physics** | de Broglie hypothesis of matter waves, de Broglie wavelength for electron, Properties of matter waves, Wave function and probability density, mathematical conditions for wave function, problems on de Broglie wavelength, Need and significance of Schrödinger’s equations, Schrödinger’s time independent and time dependent equations, Energy of a particle enclosed in a rigid box and related numerical problems, Quantum mechanical tunneling, Principles of quantum computing: concept of Qubit. | 6 | CO5 |
-| 6 | **Basics Of Semiconductor Physics** | Direct and Indirect Band Gap Semiconductors, Electrical Conductivity of Semiconductors, Drift Velocity, Mobility and Conductivity in Conductors Fermi- Dirac distribution function, Position of Fermi Level in Intrinsic and Extrinsic Semiconductors. | 4 | CO6 |
+| - | **Prerequisite** | Band theory of solids Fermi Dirac Distribution function Density of States. | - | - |
+| 1 | **Semiconductors** | Types of semiconductors, Carrier Concentration in Intrinsic Semiconductors, Fermi level of Intrinsic Semi-conductors, Variation of Fermi level of Intrinsic Semiconductors, w.r.t temperature. Extrinsic Semiconductors, Fermi level of Extrinsic Semiconductors, Variation of Fermi level of Extrinsic Semiconductors, w.r.t temperature and Impurity Concentration, Equation of conductivity with current flow, Hall Effect, Calculation of Hall Voltage. | 4 | CO1 |
+| 2 | **PN Junction** | Formation of p-n junction, calculation of barrier poten-tial Diode equation, p-n junction in forward Bias, p-n junction in Reverse bias, Current- voltage curve for p-n junction diode, LED and its working.  | 4 | CO2 |
+| 3 | **Diodes** | Working of Photo diode, solar cell, Zener diode, Varactor diode, Gunn diode and their applications. | 4 | CO3 |
+| 4 | **BJT** |  BJT Structure and Operation, BJT structure, Modes of operation, CB, CE I-V characteristics BJT Amplification and Switching-Current gain, BJT as a switch. | 4 | CO4 |
+| 5 | **FETs** | Field-Effect Transistors (FETs) - FET types: JFET, MOSFET, Structure and operation MOSFETs in Detail - MOSFET structure, Enhancement and depletion modes, Threshold voltage MOSFET Applications MOSFET as a switch. | 6 | CO5 |
+| 6 | **Nano-Technology** | Introduction to Nanotechnology, Properties (optical, Electrical, Structural, Mechanical) Importance of sur-face to Volume ratio, Bonding in solids (Vander walls interactions), Application: Lithography, Single Elec-tron, Transfer (SET), Spin Valves. | 4 | CO6 |
 
 ---
 
-## Textbooks:
+## Textbooks & References:
 
-1. *A Text book of Engineering Physics* - Dr. M. N. Avadhanulu, Dr. P. G. Kshirsagar, S. Chand, Revised Edition 2014
-2. *Modern Engineering Physics* - A. S. Vasudeva, S. Chand, Revised Edition 2013
-3. *Engineering Physics* - D. K Bhattacharya, Poonam Tandon, Oxford Higher Education, 1st Edition 2015
-4. *Engineering Physics* - R. K. Gaur, S. L. Gupta, DhanpatRai Publications, 2012.
-5. *Engineering Physics* - V. Rajendran, McGraw Hill Educations, 2017.
-6. *A Textbook of Nanoscience and Nanotechnology* - T. Pradeep, Tata McGraw Hill Education Pvt. Ltd., 2012.
-
----
-
-## References:
-
-1. *Concepts of Modern Physics* - Arther Beiser, Shobhit Mahajan, S. Choudhury, McGraw Hill, 7th Edition 2017.
-2. *Fundamentals of Optics* - Francis A. Jenkins, Harvey E. White, McGraw Hill Publication, India, 4th Edition.
-3. *Fundamentals of Physics* - Halliday and Resnick, Wiley Publication.
-4. *Introduction to Electrodynamics* - D. J. Griffiths, Pearson Publication Online.
+1.		Engineering Physics	D. K. Bhattacharya, Poonam Tandon	Oxford University Press	-	2015
+2.		Solid State Electronic Devices	B. G. Streetman	Pearson	2014
+3.		Electronic Devices and Circuits	Thomas L. Floyd	Pearson	2010
+4.		Electronic Devices and Circuits	David A. Bell	Oxford University Press	2008
+5.		Semiconductor Physics and Devices – Basic Principles	Donald Neamen	McGraw Hill	2021
+6.		Physics of Semiconductor Devices	S. M. Sze, Kwok K. Ng	John Wiley & Sons	2006
+7.		Electronic Devices and Circuit Theory	R. Boylestad, L. Nashelsky	Pearson	2015
 
 ---
 
@@ -87,4 +77,4 @@
 
 ---
 
-This repository will host materials, assignments, and resources for the **Applied Physics** course. Stay updated with the latest content uploaded here throughout the semester!
+This repository will host materials, assignments, and resources for the **Semiconductor Physics** course. Stay updated with the latest content uploaded here throughout the semester!
