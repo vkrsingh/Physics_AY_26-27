@@ -1,17 +1,12 @@
 # Time-Table
 
-Week-1: https://tsdcem-my.sharepoint.com/:x:/g/personal/tlp_tsdcem_ac_in/IQBIkneoTIqMTo1KvpGO8zOYAYM7TpFxrFLiNfDK4nTl00g?e=hIN0gN
+Week-1: https://tsdcem-my.sharepoint.com/:x:/g/personal/tlp_tsdcem_ac_in/IQAhyIp9-mMVRYL08u1A4k-vAfJyD44AuYQiey8EW6rdBks?e=1Dvh18
 
-Week-2: https://tsdcem-my.sharepoint.com/:x:/g/personal/tlp_tsdcem_ac_in/IQD450Lt0axeSokwdklvbvaaAVFb97HjwxJp1LxbS1cbxks?e=zdbvEc
-
-Week-3: Ganesha Festival Vaccation
-
-Week-4: https://tsdcem-my.sharepoint.com/:x:/g/personal/tlp_tsdcem_ac_in/IQDC9C-99L5LSakK-3W281kyAQI9Li59xOTl6xGD0lGSghk?rtime=Zw9hOjUd30g
 
 ---
 
 
-# Attendance: FE, DIV: D, E, F and G
+# Attendance: FE, DIV: E, F and G
 
 ## Instructions for Students
 
