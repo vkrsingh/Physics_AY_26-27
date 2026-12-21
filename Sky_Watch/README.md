@@ -8,6 +8,7 @@
 
 **Observation Nights:** 22 – 25 December 2026
 
+
 ## 📋 Overview
 
 Welcome to the official Night Sky Observation guide for the **NSS Residential Camp 2026–2027**. Late December in Vasai/Virar offers cool, dry winter skies ideal for spotting the brightest winter constellations, prominent Solar System planets, the waxing/full **Cold Supermoon (Dec 24)**, and bright artificial satellites passing overhead.
@@ -30,9 +31,9 @@ Welcome to the official Night Sky Observation guide for the **NSS Residential Ca
 
 3. **Recommended Free Mobile Apps:**
 
-   * **Stellarium** / **Sky Tonight** (Enable *Night Mode* for live star maps)
+   * **Stellarium:** https://play.google.com/store/apps/details?id=com.noctuasoftware.stellarium_free&pcampaignid=web_share](https://play.google.com/store/apps/details?id=com.noctuasoftware.stellarium_free&pcampaignid=web_share) 
 
-   * **Heavens-Above** / **ISS Detector** (For exact minute-by-minute satellite pass predictions)
+   * **Heavens-Above** / **ISS Detector:** (For exact minute-by-minute satellite pass predictions): https://play.google.com/store/apps/details?id=com.runar.issdetector&pcampaignid=web_share
 
 ## 🔭 Quick Reference: Visible Planets & Key Stars
 
@@ -127,24 +128,19 @@ Upload photos captured during tonight's stargazing session at **Seva Vivek** int
 
 | Photo | Target / Description | Date & Time (IST) | Captured By |
 | :---: | :--- | :--- | :--- |
-| ![Photo 1](images/observation-1.jpg) | *e.g., Orion's Belt & Betelgeuse over Virar East* | *22 Dec 2026, 09:20 PM* | *Your Name* |
-| ![Photo 2](images/observation-2.jpg) | *e.g., Moon & Jupiter rising* | *22 Dec 2026, 10:25 PM* | *Your Name* |
-| ![Photo 3](images/observation-3.jpg) | *e.g., NSS Campers Group Stargazing Session* | *22 Dec 2026, 10:45 PM* | *Your Name* |
+| ![Photo 1](<img width="1280" height="960" alt="1" src="https://github.com/user-attachments/assets/a55c9b84-3600-47f0-aa51-44fabe5402d6" />
+) | *e.g., Orion's Belt & Sirus, Regel and Betelgeuse over Virar East* | *22 Dec 2026, 10:20 PM* |
+| ![Photo 2](<img width="1080" height="1440" alt="2" src="https://github.com/user-attachments/assets/785549ec-8500-4b7b-824c-5f2e72b365a6" />
+) | *e.g., Mars & Jupiter rising* | *22 Dec 2026, 11:25 PM* |
 
-> **How to upload your images on GitHub:**
-> 1. Click **Add file → Upload files** in your repository.
-> 2. Upload your photos into a folder named `images/` (or simply drag and drop them directly into the GitHub README editor—GitHub will automatically create the image link for you!).
-> 3. Replace `observation-1.jpg`, `observation-2.jpg`, etc., with your actual filenames and update the captions above.
 
 ## 🎒 Observer Checklist for Campers
 
 * \[ \] Warm layer / light jacket (December nights in Vasai get breezy after 10 PM)
 
-* \[ \] Mat or bedsheet for lying down comfortably during overhead viewing
-
 * \[ \] Water bottle
 
-* \[ \] Red-light torch (or torch covered with red cellophane)
+* \[ \] torch (or torch cellophane)
 
 * \[ \] Notebook & pen to log observed stars, planets, and satellites
 
