@@ -128,10 +128,8 @@ Upload photos captured during tonight's stargazing session at **Seva Vivek** int
 
 | Photo | Target / Description (Date & Time (IST)) |
 | :---: | :--- |
-| <img width="1280" height="960" alt="1" src="https://github.com/user-attachments/assets/a55c9b84-3600-47f0-aa51-44fabe5402d6" />
-| *Orion's Belt & Sirus, Regel and Betelgeuse over Virar East*  (*22 Dec 2026, 10:20 PM*) |
-| <img width="1080" height="1440" alt="2" src="https://github.com/user-attachments/assets/785549ec-8500-4b7b-824c-5f2e72b365a6" />
-| *Mars & Jupiter rising* (*22 Dec 2026, 11:25 PM*) |
+| <img width="1280" height="960" alt="1" src="https://github.com/user-attachments/assets/a55c9b84-3600-47f0-aa51-44fabe5402d6" /> | *Orion's Belt & Sirus, Regel and Betelgeuse over Virar East*  (*22 Dec 2026, 10:20 PM*) |
+| <img width="1080" height="1440" alt="2" src="https://github.com/user-attachments/assets/785549ec-8500-4b7b-824c-5f2e72b365a6" /> | *Mars & Jupiter rising* (*22 Dec 2026, 11:25 PM*) |
 
 
 ## 🎒 Observer Checklist for Campers
