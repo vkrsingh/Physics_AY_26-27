@@ -4,7 +4,16 @@ Week-1: https://tsdcem-my.sharepoint.com/:x:/g/personal/tlp_tsdcem_ac_in/IQAhyIp
 
 <img width="1848" height="219" alt="image" src="https://github.com/user-attachments/assets/4efce4f3-37f4-41d0-8d61-f54e02e07427" />
 
-		
+
+Please note the details of the timetables to be followed on Saturdays:
+
+- Tuesday's timetable will be followed on 16/01/2027
+- Thursday's timetable will be followed on 23/01/2027
+- Friday's timetable will be followed on 30/01/2027
+- Wednesday's timetable will be followed on 06/02/2027 & 13/02/2027
+- Timetable for 20/02/2027 & 27/02/2027 will be prepared as per need and will be shared accordingly.
+- Circular regarding shortening the semesters: https://tsdcem-my.sharepoint.com/:b:/g/personal/tlp_tsdcem_ac_in/IQCTnJCwgf9ZRaW54UTRurp_AUXbYBYD3dEumDW7hev1C5o
+- Working Saturdays notice: ​​https://tsdcem-my.sharepoint.com/:b:/g/personal/tlp_tsdcem_ac_in/IQCJfq8B98BoTIn-5U8kaQxnAUUdGHXEPu2SQOoaSePeGDU
 ---
 
 
